@@ -1,0 +1,6 @@
+{
+  "name": "Alexa & Avyaan",
+  "description": "An interactive, child-safe AI playmate named Alexa designed for 3-year-old Avyaan with voice talking, learning, nursery rhymes, and story games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
